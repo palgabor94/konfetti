@@ -98,6 +98,46 @@
   },
   "kemSpyWon": "A kém nyert! 🕵️",
   "kemSpyCaught": "Lebukott a kém! 🎉",
+  "hullamGameName": "Hullámhossz",
+  "hullamGameTagline": "Egy skála, egy támpont — egy hullámhosszon vagytok?",
+  "hullamRound": "{round}. kör",
+  "@hullamRound": {
+    "placeholders": {
+      "round": {"type": "int"}
+    }
+  },
+  "hullamPsychicTitle": "Te vagy a médium!",
+  "hullamPsychicInstruction": "A színes tű a titkos célon áll. Mondj HANGOSAN egy támpontot, ami odavezeti a csapatod!",
+  "hullamClueDone": "Megvan, mondtam!",
+  "hullamGuessTitle": "Hol a cél a skálán?",
+  "hullamGuessInstruction": "{name} támpontja alapján tekerjétek a tűt, aztán rögzítsétek!",
+  "@hullamGuessInstruction": {
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "hullamLock": "Rögzítjük!",
+  "hullamPoints": "+{points} pont",
+  "@hullamPoints": {
+    "placeholders": {
+      "points": {"type": "int"}
+    }
+  },
+  "hullamNoPoints": "Mellément! 0 pont",
+  "hullamNextRound": "Következő kör",
+  "hullamTeamScores": "A csapat: {a} · B csapat: {b}",
+  "@hullamTeamScores": {
+    "placeholders": {
+      "a": {"type": "int"},
+      "b": {"type": "int"}
+    }
+  },
+  "hullamCoopScore": "Közös pontszám: {score}",
+  "@hullamCoopScore": {
+    "placeholders": {
+      "score": {"type": "int"}
+    }
+  },
   "demoGameName": "Villámkör (demó)",
   "demoGameTagline": "Fejlesztői tesztjáték: titkos kabala és tempó",
   "demoSecretTitle": "A titkos kabalád",
