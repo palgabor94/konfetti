@@ -332,6 +332,90 @@ abstract class AppLocalizations {
   /// **'Lebukott a kém! 🎉'**
   String get kemSpyCaught;
 
+  /// No description provided for @hullamGameName.
+  ///
+  /// In hu, this message translates to:
+  /// **'Hullámhossz'**
+  String get hullamGameName;
+
+  /// No description provided for @hullamGameTagline.
+  ///
+  /// In hu, this message translates to:
+  /// **'Egy skála, egy támpont — egy hullámhosszon vagytok?'**
+  String get hullamGameTagline;
+
+  /// No description provided for @hullamRound.
+  ///
+  /// In hu, this message translates to:
+  /// **'{round}. kör'**
+  String hullamRound(int round);
+
+  /// No description provided for @hullamPsychicTitle.
+  ///
+  /// In hu, this message translates to:
+  /// **'Te vagy a médium!'**
+  String get hullamPsychicTitle;
+
+  /// No description provided for @hullamPsychicInstruction.
+  ///
+  /// In hu, this message translates to:
+  /// **'A színes tű a titkos célon áll. Mondj HANGOSAN egy támpontot, ami odavezeti a csapatod!'**
+  String get hullamPsychicInstruction;
+
+  /// No description provided for @hullamClueDone.
+  ///
+  /// In hu, this message translates to:
+  /// **'Megvan, mondtam!'**
+  String get hullamClueDone;
+
+  /// No description provided for @hullamGuessTitle.
+  ///
+  /// In hu, this message translates to:
+  /// **'Hol a cél a skálán?'**
+  String get hullamGuessTitle;
+
+  /// No description provided for @hullamGuessInstruction.
+  ///
+  /// In hu, this message translates to:
+  /// **'{name} támpontja alapján tekerjétek a tűt, aztán rögzítsétek!'**
+  String hullamGuessInstruction(String name);
+
+  /// No description provided for @hullamLock.
+  ///
+  /// In hu, this message translates to:
+  /// **'Rögzítjük!'**
+  String get hullamLock;
+
+  /// No description provided for @hullamPoints.
+  ///
+  /// In hu, this message translates to:
+  /// **'+{points} pont'**
+  String hullamPoints(int points);
+
+  /// No description provided for @hullamNoPoints.
+  ///
+  /// In hu, this message translates to:
+  /// **'Mellément! 0 pont'**
+  String get hullamNoPoints;
+
+  /// No description provided for @hullamNextRound.
+  ///
+  /// In hu, this message translates to:
+  /// **'Következő kör'**
+  String get hullamNextRound;
+
+  /// No description provided for @hullamTeamScores.
+  ///
+  /// In hu, this message translates to:
+  /// **'A csapat: {a} · B csapat: {b}'**
+  String hullamTeamScores(int a, int b);
+
+  /// No description provided for @hullamCoopScore.
+  ///
+  /// In hu, this message translates to:
+  /// **'Közös pontszám: {score}'**
+  String hullamCoopScore(int score);
+
   /// No description provided for @demoGameName.
   ///
   /// In hu, this message translates to:

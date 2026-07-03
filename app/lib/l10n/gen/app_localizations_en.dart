@@ -152,6 +152,60 @@ class AppLocalizationsEn extends AppLocalizations {
   String get kemSpyCaught => 'The spy got caught! 🎉';
 
   @override
+  String get hullamGameName => 'Wavelength';
+
+  @override
+  String get hullamGameTagline =>
+      'One scale, one clue — are you on the same wavelength?';
+
+  @override
+  String hullamRound(int round) {
+    return 'Round $round';
+  }
+
+  @override
+  String get hullamPsychicTitle => 'You are the psychic!';
+
+  @override
+  String get hullamPsychicInstruction =>
+      'The colored needle marks the secret target. Say a clue OUT LOUD that leads your team there!';
+
+  @override
+  String get hullamClueDone => 'Done, I said it!';
+
+  @override
+  String get hullamGuessTitle => 'Where is the target?';
+
+  @override
+  String hullamGuessInstruction(String name) {
+    return 'Turn the dial based on $name\'s clue, then lock it in!';
+  }
+
+  @override
+  String get hullamLock => 'Lock it in!';
+
+  @override
+  String hullamPoints(int points) {
+    return '+$points points';
+  }
+
+  @override
+  String get hullamNoPoints => 'Missed! 0 points';
+
+  @override
+  String get hullamNextRound => 'Next round';
+
+  @override
+  String hullamTeamScores(int a, int b) {
+    return 'Team A: $a · Team B: $b';
+  }
+
+  @override
+  String hullamCoopScore(int score) {
+    return 'Shared score: $score';
+  }
+
+  @override
   String get demoGameName => 'Lightning round (demo)';
 
   @override

@@ -152,6 +152,60 @@ class AppLocalizationsHu extends AppLocalizations {
   String get kemSpyCaught => 'Lebukott a kém! 🎉';
 
   @override
+  String get hullamGameName => 'Hullámhossz';
+
+  @override
+  String get hullamGameTagline =>
+      'Egy skála, egy támpont — egy hullámhosszon vagytok?';
+
+  @override
+  String hullamRound(int round) {
+    return '$round. kör';
+  }
+
+  @override
+  String get hullamPsychicTitle => 'Te vagy a médium!';
+
+  @override
+  String get hullamPsychicInstruction =>
+      'A színes tű a titkos célon áll. Mondj HANGOSAN egy támpontot, ami odavezeti a csapatod!';
+
+  @override
+  String get hullamClueDone => 'Megvan, mondtam!';
+
+  @override
+  String get hullamGuessTitle => 'Hol a cél a skálán?';
+
+  @override
+  String hullamGuessInstruction(String name) {
+    return '$name támpontja alapján tekerjétek a tűt, aztán rögzítsétek!';
+  }
+
+  @override
+  String get hullamLock => 'Rögzítjük!';
+
+  @override
+  String hullamPoints(int points) {
+    return '+$points pont';
+  }
+
+  @override
+  String get hullamNoPoints => 'Mellément! 0 pont';
+
+  @override
+  String get hullamNextRound => 'Következő kör';
+
+  @override
+  String hullamTeamScores(int a, int b) {
+    return 'A csapat: $a · B csapat: $b';
+  }
+
+  @override
+  String hullamCoopScore(int score) {
+    return 'Közös pontszám: $score';
+  }
+
+  @override
   String get demoGameName => 'Villámkör (demó)';
 
   @override

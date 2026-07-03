@@ -5,6 +5,7 @@ import 'package:konfetti_shared/konfetti_shared.dart';
 
 import '../l10n/l10n.dart';
 import 'demo/demo_screen.dart';
+import 'hullam/hullam_screen.dart';
 import 'kem/kem_screen.dart';
 
 /// App-side binding of a [PartyGame] to its UI and store metadata. The shell
@@ -50,6 +51,15 @@ final List<GameModule> gameRegistry = [
     hasContentPack: true,
     buildScreen: (context) => const KemGameScreen(),
     buildResultsHeader: (context) => const KemResultsHeader(),
+  ),
+  GameModule(
+    game: const HullamGame(),
+    nameOf: (l) => l.hullamGameName,
+    taglineOf: (l) => l.hullamGameTagline,
+    emoji: '🎯',
+    hasContentPack: true,
+    buildScreen: (context) => const HullamGameScreen(),
+    buildResultsHeader: (context) => const HullamResultsHeader(),
   ),
   GameModule(
     game: const DemoGame(),
