@@ -5,6 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:konfetti_shared/konfetti_shared.dart';
 
+import '../../games/content_loader.dart';
 import '../../games/registry.dart';
 import '../../l10n/l10n.dart';
 import '../../session/providers.dart';
@@ -51,6 +52,7 @@ class _PlayerSetupScreenState extends ConsumerState<PlayerSetupScreen> {
   Future<void> _start() async {
     if (_starting) return;
     setState(() => _starting = true);
+    final locale = Localizations.localeOf(context).languageCode;
     final players = [
       for (final (i, name) in _names.indexed)
         PlayerInfo(
@@ -60,9 +62,13 @@ class _PlayerSetupScreenState extends ConsumerState<PlayerSetupScreen> {
           isHost: i == 0,
         ),
     ];
+    final content = widget.module.hasContentPack
+        ? await loadContentPack(widget.module.id, locale: locale)
+        : const <String, dynamic>{};
     await ref.read(activeGameProvider.notifier).startPassAndPlay(
           module: widget.module,
           players: players,
+          content: content,
         );
     if (mounted) context.go('/play');
   }

@@ -5,6 +5,7 @@ import 'package:konfetti_shared/konfetti_shared.dart';
 
 import '../l10n/l10n.dart';
 import 'demo/demo_screen.dart';
+import 'kem/kem_screen.dart';
 
 /// App-side binding of a [PartyGame] to its UI and store metadata. The shell
 /// only ever iterates this registry; nothing else knows concrete games.
@@ -15,6 +16,8 @@ class GameModule {
     required this.taglineOf,
     required this.emoji,
     required this.buildScreen,
+    this.buildResultsHeader,
+    this.hasContentPack = false,
     this.debugOnly = false,
   });
 
@@ -24,6 +27,14 @@ class GameModule {
   final String emoji;
   final WidgetBuilder buildScreen;
 
+  /// Optional game-flavored block rendered above the shared scoreboard
+  /// (e.g. kem: who the spy was, which location).
+  final WidgetBuilder? buildResultsHeader;
+
+  /// True if a JSON pack must be loaded from the shared package before
+  /// GameLogic.setup runs.
+  final bool hasContentPack;
+
   /// Dev fixtures (demo game) never show up in release builds.
   final bool debugOnly;
 
@@ -31,6 +42,15 @@ class GameModule {
 }
 
 final List<GameModule> gameRegistry = [
+  GameModule(
+    game: const KemGame(),
+    nameOf: (l) => l.kemGameName,
+    taglineOf: (l) => l.kemGameTagline,
+    emoji: '🕵️',
+    hasContentPack: true,
+    buildScreen: (context) => const KemGameScreen(),
+    buildResultsHeader: (context) => const KemResultsHeader(),
+  ),
   GameModule(
     game: const DemoGame(),
     nameOf: (l) => l.demoGameName,

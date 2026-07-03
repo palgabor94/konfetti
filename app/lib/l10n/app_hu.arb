@@ -55,6 +55,49 @@
   },
   "playAgain": "Új kör",
   "backToGames": "Vissza a játékokhoz",
+  "cancel": "Mégse",
+  "kemGameName": "Kém a csapatban",
+  "kemGameTagline": "Kérdezz, figyelj, leplezd le a kémet — vagy blöffölj végig!",
+  "kemLocationLabel": "Helyszín",
+  "kemRoleLabel": "Szereped",
+  "kemHiddenLocation": "❓❓❓",
+  "kemSpyRole": "KÉM",
+  "kemSpyHint": "Találd ki a helyszínt a kérdésekből! Bármikor tippelhetsz, de ha tévedsz, veszítesz.",
+  "kemNonSpyHint": "Válaszolj úgy, hogy a kém ne jöjjön rá a helyszínre!",
+  "kemAsksPair": "{asker} kérdez: {target}",
+  "@kemAsksPair": {
+    "placeholders": {
+      "asker": {"type": "String"},
+      "target": {"type": "String"}
+    }
+  },
+  "kemAsksNobody": "{asker} kérdez",
+  "@kemAsksNobody": {
+    "placeholders": {
+      "asker": {"type": "String"}
+    }
+  },
+  "kemPickTarget": "Koppints arra, akit kérdez!",
+  "kemCallVote": "Szavazás!",
+  "kemSpyGuessButton": "A kém vagyok — tippelek!",
+  "kemSpyGuessWarning": "Ezzel felfeded magad az egész csapat előtt. Ha rossz helyszínt mondasz, veszítesz. Biztos?",
+  "kemWhoAreYou": "Ki vagy?",
+  "kemPickLocation": "Melyik a helyszín?",
+  "kemVoteTitle": "Szerinted ki a kém?",
+  "kemSpyWas": "A kém: {name}",
+  "@kemSpyWas": {
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "kemLocationWas": "A helyszín: {name}",
+  "@kemLocationWas": {
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "kemSpyWon": "A kém nyert! 🕵️",
+  "kemSpyCaught": "Lebukott a kém! 🎉",
   "demoGameName": "Villámkör (demó)",
   "demoGameTagline": "Fejlesztői tesztjáték: titkos kabala és tempó",
   "demoSecretTitle": "A titkos kabalád",
