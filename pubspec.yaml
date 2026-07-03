@@ -1,0 +1,24 @@
+name: konfetti_workspace
+description: Konfetti monorepo workspace. See CLAUDE.md for layout.
+publish_to: none
+
+environment:
+  sdk: ^3.11.0
+
+workspace:
+  - packages/shared
+  - app
+
+dev_dependencies:
+  melos: ^8.1.0
+
+melos:
+  scripts:
+    analyze:
+      description: Static analysis for every package.
+      run: dart analyze --fatal-infos .
+    test:
+      description: All tests (pure Dart first, then Flutter).
+      steps:
+        - melos exec --no-depends-on="flutter" --dir-exists="test" -- dart test
+        - melos exec --depends-on="flutter" --dir-exists="test" -- flutter test

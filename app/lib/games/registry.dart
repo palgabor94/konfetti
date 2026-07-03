@@ -1,0 +1,56 @@
+import 'package:flutter/foundation.dart';
+import 'package:flutter/widgets.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:konfetti_shared/konfetti_shared.dart';
+
+import '../l10n/l10n.dart';
+import 'demo/demo_screen.dart';
+
+/// App-side binding of a [PartyGame] to its UI and store metadata. The shell
+/// only ever iterates this registry; nothing else knows concrete games.
+class GameModule {
+  const GameModule({
+    required this.game,
+    required this.nameOf,
+    required this.taglineOf,
+    required this.emoji,
+    required this.buildScreen,
+    this.debugOnly = false,
+  });
+
+  final PartyGame game;
+  final String Function(AppLocalizations) nameOf;
+  final String Function(AppLocalizations) taglineOf;
+  final String emoji;
+  final WidgetBuilder buildScreen;
+
+  /// Dev fixtures (demo game) never show up in release builds.
+  final bool debugOnly;
+
+  String get id => game.id;
+}
+
+final List<GameModule> gameRegistry = [
+  GameModule(
+    game: const DemoGame(),
+    nameOf: (l) => l.demoGameName,
+    taglineOf: (l) => l.demoGameTagline,
+    emoji: '⚡️',
+    debugOnly: true,
+    buildScreen: (context) => const DemoGameScreen(),
+  ),
+];
+
+final visibleGamesProvider = Provider<List<GameModule>>(
+  (ref) => [
+    for (final m in gameRegistry)
+      if (!m.debugOnly || kDebugMode) m,
+  ],
+);
+
+GameModule? moduleById(String gameId) {
+  for (final m in gameRegistry) {
+    if (m.id == gameId) return m;
+  }
+  return null;
+}

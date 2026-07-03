@@ -1,0 +1,19 @@
+# Dart / Flutter
+.dart_tool/
+build/
+*.iml
+
+# IDE
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+
+# Node (functions)
+node_modules/
+*.log
+
+# Firebase local
+.firebase/
+firebase-debug.log

@@ -1,0 +1,82 @@
+{
+  "@@locale": "hu",
+  "gamesTitle": "Játékok",
+  "gameMeta": "{minPlayers}–{maxPlayers} fő · kb. {minutes} perc",
+  "@gameMeta": {
+    "placeholders": {
+      "minPlayers": {"type": "int"},
+      "maxPlayers": {"type": "int"},
+      "minutes": {"type": "int"}
+    }
+  },
+  "playersTitle": "Játékosok",
+  "playerNameHint": "Játékos neve",
+  "addPlayer": "Hozzáadás",
+  "startGame": "Indítás",
+  "needMorePlayers": "Legalább {min} játékos kell",
+  "@needMorePlayers": {
+    "placeholders": {
+      "min": {"type": "int"}
+    }
+  },
+  "playersCount": "{count} / {max} játékos",
+  "@playersCount": {
+    "placeholders": {
+      "count": {"type": "int"},
+      "max": {"type": "int"}
+    }
+  },
+  "passPhoneTo": "Add át a telefont: {name}",
+  "@passPhoneTo": {
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "revealButton": "Itt vagyok, mutasd!",
+  "gotIt": "Megvan!",
+  "turnOf": "{name} köre",
+  "@turnOf": {
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "secondsShort": "{seconds} mp",
+  "@secondsShort": {
+    "placeholders": {
+      "seconds": {"type": "int"}
+    }
+  },
+  "resultsTitle": "Eredmény",
+  "winnerLabel": "Győztes: {names}",
+  "@winnerLabel": {
+    "placeholders": {
+      "names": {"type": "String"}
+    }
+  },
+  "playAgain": "Új kör",
+  "backToGames": "Vissza a játékokhoz",
+  "demoGameName": "Villámkör (demó)",
+  "demoGameTagline": "Fejlesztői tesztjáték: titkos kabala és tempó",
+  "demoSecretTitle": "A titkos kabalád",
+  "demoSecretHint": "Jegyezd meg, aztán add tovább a telefont!",
+  "demoGetReady": "{name}, készülj!",
+  "@demoGetReady": {
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "demoTapExplainer": "Ha indítod, {seconds} másodpercig nyomkodhatod a gombot. Minden nyomás egy pont!",
+  "@demoTapExplainer": {
+    "placeholders": {
+      "seconds": {"type": "int"}
+    }
+  },
+  "demoStartTapping": "Mehet!",
+  "demoTapButton": "NYOMD!",
+  "demoTapCount": "{count} nyomás",
+  "@demoTapCount": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  }
+}
