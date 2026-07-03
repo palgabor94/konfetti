@@ -74,6 +74,84 @@ class AppLocalizationsHu extends AppLocalizations {
   String get backToGames => 'Vissza a játékokhoz';
 
   @override
+  String get cancel => 'Mégse';
+
+  @override
+  String get kemGameName => 'Kém a csapatban';
+
+  @override
+  String get kemGameTagline =>
+      'Kérdezz, figyelj, leplezd le a kémet — vagy blöffölj végig!';
+
+  @override
+  String get kemLocationLabel => 'Helyszín';
+
+  @override
+  String get kemRoleLabel => 'Szereped';
+
+  @override
+  String get kemHiddenLocation => '❓❓❓';
+
+  @override
+  String get kemSpyRole => 'KÉM';
+
+  @override
+  String get kemSpyHint =>
+      'Találd ki a helyszínt a kérdésekből! Bármikor tippelhetsz, de ha tévedsz, veszítesz.';
+
+  @override
+  String get kemNonSpyHint =>
+      'Válaszolj úgy, hogy a kém ne jöjjön rá a helyszínre!';
+
+  @override
+  String kemAsksPair(String asker, String target) {
+    return '$asker kérdez: $target';
+  }
+
+  @override
+  String kemAsksNobody(String asker) {
+    return '$asker kérdez';
+  }
+
+  @override
+  String get kemPickTarget => 'Koppints arra, akit kérdez!';
+
+  @override
+  String get kemCallVote => 'Szavazás!';
+
+  @override
+  String get kemSpyGuessButton => 'A kém vagyok — tippelek!';
+
+  @override
+  String get kemSpyGuessWarning =>
+      'Ezzel felfeded magad az egész csapat előtt. Ha rossz helyszínt mondasz, veszítesz. Biztos?';
+
+  @override
+  String get kemWhoAreYou => 'Ki vagy?';
+
+  @override
+  String get kemPickLocation => 'Melyik a helyszín?';
+
+  @override
+  String get kemVoteTitle => 'Szerinted ki a kém?';
+
+  @override
+  String kemSpyWas(String name) {
+    return 'A kém: $name';
+  }
+
+  @override
+  String kemLocationWas(String name) {
+    return 'A helyszín: $name';
+  }
+
+  @override
+  String get kemSpyWon => 'A kém nyert! 🕵️';
+
+  @override
+  String get kemSpyCaught => 'Lebukott a kém! 🎉';
+
+  @override
   String get demoGameName => 'Villámkör (demó)';
 
   @override

@@ -74,6 +74,84 @@ class AppLocalizationsEn extends AppLocalizations {
   String get backToGames => 'Back to games';
 
   @override
+  String get cancel => 'Cancel';
+
+  @override
+  String get kemGameName => 'Spy in the Team';
+
+  @override
+  String get kemGameTagline =>
+      'Ask, listen, unmask the spy — or bluff your way through!';
+
+  @override
+  String get kemLocationLabel => 'Location';
+
+  @override
+  String get kemRoleLabel => 'Your role';
+
+  @override
+  String get kemHiddenLocation => '❓❓❓';
+
+  @override
+  String get kemSpyRole => 'SPY';
+
+  @override
+  String get kemSpyHint =>
+      'Work out the location from the questions! You can guess anytime, but a wrong guess loses.';
+
+  @override
+  String get kemNonSpyHint =>
+      'Answer without giving the location away to the spy!';
+
+  @override
+  String kemAsksPair(String asker, String target) {
+    return '$asker asks $target';
+  }
+
+  @override
+  String kemAsksNobody(String asker) {
+    return '$asker asks';
+  }
+
+  @override
+  String get kemPickTarget => 'Tap whoever they should ask!';
+
+  @override
+  String get kemCallVote => 'Vote now!';
+
+  @override
+  String get kemSpyGuessButton => 'I\'m the spy — I\'ll guess!';
+
+  @override
+  String get kemSpyGuessWarning =>
+      'This reveals you to the whole group. A wrong location loses. Sure?';
+
+  @override
+  String get kemWhoAreYou => 'Who are you?';
+
+  @override
+  String get kemPickLocation => 'Which location is it?';
+
+  @override
+  String get kemVoteTitle => 'Who do you think the spy is?';
+
+  @override
+  String kemSpyWas(String name) {
+    return 'The spy was $name';
+  }
+
+  @override
+  String kemLocationWas(String name) {
+    return 'The location was $name';
+  }
+
+  @override
+  String get kemSpyWon => 'The spy wins! 🕵️';
+
+  @override
+  String get kemSpyCaught => 'The spy got caught! 🎉';
+
+  @override
   String get demoGameName => 'Lightning round (demo)';
 
   @override

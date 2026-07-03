@@ -200,6 +200,138 @@ abstract class AppLocalizations {
   /// **'Vissza a játékokhoz'**
   String get backToGames;
 
+  /// No description provided for @cancel.
+  ///
+  /// In hu, this message translates to:
+  /// **'Mégse'**
+  String get cancel;
+
+  /// No description provided for @kemGameName.
+  ///
+  /// In hu, this message translates to:
+  /// **'Kém a csapatban'**
+  String get kemGameName;
+
+  /// No description provided for @kemGameTagline.
+  ///
+  /// In hu, this message translates to:
+  /// **'Kérdezz, figyelj, leplezd le a kémet — vagy blöffölj végig!'**
+  String get kemGameTagline;
+
+  /// No description provided for @kemLocationLabel.
+  ///
+  /// In hu, this message translates to:
+  /// **'Helyszín'**
+  String get kemLocationLabel;
+
+  /// No description provided for @kemRoleLabel.
+  ///
+  /// In hu, this message translates to:
+  /// **'Szereped'**
+  String get kemRoleLabel;
+
+  /// No description provided for @kemHiddenLocation.
+  ///
+  /// In hu, this message translates to:
+  /// **'❓❓❓'**
+  String get kemHiddenLocation;
+
+  /// No description provided for @kemSpyRole.
+  ///
+  /// In hu, this message translates to:
+  /// **'KÉM'**
+  String get kemSpyRole;
+
+  /// No description provided for @kemSpyHint.
+  ///
+  /// In hu, this message translates to:
+  /// **'Találd ki a helyszínt a kérdésekből! Bármikor tippelhetsz, de ha tévedsz, veszítesz.'**
+  String get kemSpyHint;
+
+  /// No description provided for @kemNonSpyHint.
+  ///
+  /// In hu, this message translates to:
+  /// **'Válaszolj úgy, hogy a kém ne jöjjön rá a helyszínre!'**
+  String get kemNonSpyHint;
+
+  /// No description provided for @kemAsksPair.
+  ///
+  /// In hu, this message translates to:
+  /// **'{asker} kérdez: {target}'**
+  String kemAsksPair(String asker, String target);
+
+  /// No description provided for @kemAsksNobody.
+  ///
+  /// In hu, this message translates to:
+  /// **'{asker} kérdez'**
+  String kemAsksNobody(String asker);
+
+  /// No description provided for @kemPickTarget.
+  ///
+  /// In hu, this message translates to:
+  /// **'Koppints arra, akit kérdez!'**
+  String get kemPickTarget;
+
+  /// No description provided for @kemCallVote.
+  ///
+  /// In hu, this message translates to:
+  /// **'Szavazás!'**
+  String get kemCallVote;
+
+  /// No description provided for @kemSpyGuessButton.
+  ///
+  /// In hu, this message translates to:
+  /// **'A kém vagyok — tippelek!'**
+  String get kemSpyGuessButton;
+
+  /// No description provided for @kemSpyGuessWarning.
+  ///
+  /// In hu, this message translates to:
+  /// **'Ezzel felfeded magad az egész csapat előtt. Ha rossz helyszínt mondasz, veszítesz. Biztos?'**
+  String get kemSpyGuessWarning;
+
+  /// No description provided for @kemWhoAreYou.
+  ///
+  /// In hu, this message translates to:
+  /// **'Ki vagy?'**
+  String get kemWhoAreYou;
+
+  /// No description provided for @kemPickLocation.
+  ///
+  /// In hu, this message translates to:
+  /// **'Melyik a helyszín?'**
+  String get kemPickLocation;
+
+  /// No description provided for @kemVoteTitle.
+  ///
+  /// In hu, this message translates to:
+  /// **'Szerinted ki a kém?'**
+  String get kemVoteTitle;
+
+  /// No description provided for @kemSpyWas.
+  ///
+  /// In hu, this message translates to:
+  /// **'A kém: {name}'**
+  String kemSpyWas(String name);
+
+  /// No description provided for @kemLocationWas.
+  ///
+  /// In hu, this message translates to:
+  /// **'A helyszín: {name}'**
+  String kemLocationWas(String name);
+
+  /// No description provided for @kemSpyWon.
+  ///
+  /// In hu, this message translates to:
+  /// **'A kém nyert! 🕵️'**
+  String get kemSpyWon;
+
+  /// No description provided for @kemSpyCaught.
+  ///
+  /// In hu, this message translates to:
+  /// **'Lebukott a kém! 🎉'**
+  String get kemSpyCaught;
+
   /// No description provided for @demoGameName.
   ///
   /// In hu, this message translates to:

@@ -47,36 +47,40 @@ class GamePlayScreen extends ConsumerWidget {
     }
 
     final gameView = active.module.buildScreen(context);
-    final session = active.session;
+    final session = active.passAndPlay;
 
-    // Secret-info gating declared by the game's reveal policy.
-    final pending = logic is PrivateRevealPolicy
-        // ignore: unnecessary_cast
-        ? (logic as PrivateRevealPolicy).pendingReveals(public)
-        : const <String>[];
-    if (pending.isNotEmpty) {
-      final player = active.playerById(pending.first);
-      return PrivateRevealGate(
-        key: const ValueKey('reveal-gate'),
-        player: player,
-        ramp: ramp,
-        onOpened: () => session.setActivePlayer(player.id),
-        child: gameView,
-      );
-    }
+    // Hand-over gating is a pass-and-play concern; on networked sessions
+    // every player already looks at their own device.
+    if (session != null) {
+      // Secret-info gating declared by the game's reveal policy.
+      final pending = logic is PrivateRevealPolicy
+          // ignore: unnecessary_cast
+          ? (logic as PrivateRevealPolicy).pendingReveals(public)
+          : const <String>[];
+      if (pending.isNotEmpty) {
+        final player = active.playerById(pending.first);
+        return PrivateRevealGate(
+          key: const ValueKey('reveal-gate'),
+          player: player,
+          ramp: ramp,
+          onOpened: () => session.setActivePlayer(player.id),
+          child: gameView,
+        );
+      }
 
-    // Turn hand-over: games publish `activePid` in public state; in
-    // pass-and-play the shell walks the phone over to that player.
-    final activePid = public['activePid'] as String?;
-    if (activePid != null) {
-      final player = active.playerById(activePid);
-      return PrivateRevealGate(
-        key: const ValueKey('turn-gate'),
-        player: player,
-        ramp: ramp,
-        onOpened: () => session.setActivePlayer(player.id),
-        child: gameView,
-      );
+      // Turn hand-over: games publish `activePid` in public state; in
+      // pass-and-play the shell walks the phone over to that player.
+      final activePid = public['activePid'] as String?;
+      if (activePid != null) {
+        final player = active.playerById(activePid);
+        return PrivateRevealGate(
+          key: const ValueKey('turn-gate'),
+          player: player,
+          ramp: ramp,
+          onOpened: () => session.setActivePlayer(player.id),
+          child: gameView,
+        );
+      }
     }
 
     return gameView;
@@ -116,6 +120,10 @@ class _ResultsView extends ConsumerWidget {
         Text(l10n.resultsTitle,
             textAlign: TextAlign.center,
             style: Theme.of(context).textTheme.headlineMedium),
+        if (active.module.buildResultsHeader != null) ...[
+          const SizedBox(height: 12),
+          active.module.buildResultsHeader!(context),
+        ],
         if (winnerNames.isNotEmpty)
           Padding(
             padding: const EdgeInsets.only(top: 4),

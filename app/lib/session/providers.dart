@@ -12,8 +12,13 @@ class ActiveGame {
   });
 
   final GameModule module;
-  final PassAndPlaySession session;
+  final GameSession session;
   final List<PlayerInfo> players;
+
+  /// Non-null only in pass-and-play; the shell uses it for hand-over gating.
+  /// Game module UIs may use it to branch table-mode vs own-device flows.
+  PassAndPlaySession? get passAndPlay =>
+      session is PassAndPlaySession ? session as PassAndPlaySession : null;
 
   PlayerInfo playerById(String id) => players.firstWhere((p) => p.id == id);
 }
@@ -25,9 +30,14 @@ class ActiveGameNotifier extends Notifier<ActiveGame?> {
   Future<void> startPassAndPlay({
     required GameModule module,
     required List<PlayerInfo> players,
+    Map<String, dynamic> content = const {},
   }) async {
     await state?.session.leave();
-    final session = PassAndPlaySession(game: module.game, players: players);
+    final session = PassAndPlaySession(
+      game: module.game,
+      players: players,
+      content: content,
+    );
     await session.start();
     state = ActiveGame(module: module, session: session, players: players);
   }
